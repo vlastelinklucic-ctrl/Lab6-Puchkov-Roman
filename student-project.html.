@@ -1,0 +1,16 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Мой учебный проект</title>
+</head>
+<body>
+    <h1>Лабораторная работа №6</h1>
+    <h2>Пучков Роман — 24КИР3</h2>
+    <p>Мой первый проект в GitHub Codespaces!</p>
+    <button onclick="alert('Проект работает!')">
+        Проверить проект
+    </button>
+</body>
+</html>
