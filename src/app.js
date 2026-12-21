@@ -1,0 +1,1 @@
+const button=document.querySelector("#hello");const message=document.querySelector("#message");button.addEventListener("click",()=>{message.textContent="Отлично! Интерактивность работает 🚀";});
